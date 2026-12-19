@@ -4,28 +4,52 @@
   <strong>Python Full-Stack Developer · Junior Network Engineer</strong><br>
   Kerala, India · Open to full-time and freelance work
   <br><br>
-  <img width="680" alt="Full-Stack Engineer &amp; UI Architect" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=23&amp;duration=3200&amp;pause=1400&amp;color=00F5D4&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=52&amp;lines=Full-Stack+Engineer+%26+UI+Architect;Building+Scalable+Systems+%26+Open-Source+Tools;Always+Learning+%E2%80%A2+Always+Shipping" />
+  <img width="680" alt="Junior Network Engineer and Python Full-Stack Developer" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=23&amp;duration=3200&amp;pause=1400&amp;color=00F5D4&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=52&amp;lines=Junior+Network+Engineer;Cisco+Packet+Tracer+%E2%80%A2+Routing+%26+Switching;Python+Full-Stack+Developer;Django+REST+Framework+%E2%80%A2+React" />
   <p>
     <a href="https://nabeeln-dev.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-00F5D4?style=for-the-badge&amp;logo=vercel&amp;logoColor=111827"></a>
     <a href="https://linkedin.com/in/nabeel-n-dev"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-7000FF?style=for-the-badge"></a>
     <a href="mailto:nabeeln1230@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-FF007F?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
   </p>
-  <a href="#selected-work">Projects</a> · <a href="#toolkit">Toolkit</a> · <a href="#github-activity">Activity</a> · <a href="https://docs.google.com/document/d/1csLY3mK6CC9H_Rbbi9rpna2t7UYLI1h_/export?format=pdf">Résumé ↓</a>
+  <a href="#network-engineering">Networking</a> · <a href="#web-development">Web projects</a> · <a href="#toolkit">Toolkit</a> · <a href="#github-activity">Activity</a> · <a href="https://docs.google.com/document/d/1csLY3mK6CC9H_Rbbi9rpna2t7UYLI1h_/export?format=pdf">Résumé ↓</a>
 </div>
 
 <img width="100%" src="./assets/neon-divider.svg" alt="">
 
-- 🔭 **Current focus** · Building React interfaces and Django APIs for booking and business websites.
-- 🌱 **Learning** · PostgreSQL, Docker and network troubleshooting.
-- ⚡ **Fun fact** · My projects let you follow a packet from TVM to Kochi or a booking from patient to doctor.
+I work on both sides of a web request. I build Django APIs and React interfaces, and I use Cisco Packet Tracer to study how traffic travels between networks.
 
-## Selected work
+## Network engineering
 
-<img width="100%" src="./assets/network.svg" alt="Enterprise Network Lab">
+<a href="https://github.com/Nabeel-N-tech/Enterprise-level-Network"><img width="100%" src="./assets/network.svg" alt="Enterprise Network Lab in Cisco Packet Tracer"></a>
 
-**Kochi HQ ↔ TVM branch** · Follow a packet through a two-site Cisco Packet Tracer lab with six HQ VLANs.
+### Kochi HQ ↔ TVM branch
 
-[Explore the topology](https://github.com/Nabeel-N-tech/Enterprise-level-Network) · [Download the lab](https://raw.githubusercontent.com/Nabeel-N-tech/Enterprise-level-Network/main/network_project2.pkt)
+I designed a two-site lab with **six VLANs** at headquarters. One multilayer switch serves the office and guest networks. The other connects the servers and IoT devices.
+
+**Can a branch PC reach the FTP server in Kochi and get a reply?** My [seven-step walkthrough](https://github.com/Nabeel-N-tech/Enterprise-level-Network#trace-a-packet) follows that path and shows where to check the gateway, VLAN membership and return route.
+
+[Explore the lab](https://github.com/Nabeel-N-tech/Enterprise-level-Network) · [View the topology](https://github.com/Nabeel-N-tech/Enterprise-level-Network#topology) · [Download the .pkt file](https://raw.githubusercontent.com/Nabeel-N-tech/Enterprise-level-Network/main/network_project2.pkt)
+
+<details>
+<summary><strong>See the network map and VLAN assignments</strong></summary>
+
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Nabeel-N-tech/Enterprise-level-Network/main/assets/map-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/Nabeel-N-tech/Enterprise-level-Network/main/assets/map.svg" alt="The TVM branch connects to Kochi HQ through a single router link. Two HQ multilayer switches serve four access switches.">
+</picture>
+
+| Office networks | Services and wireless |
+| --- | --- |
+| 10 · Sales | 40 · DHCP, AAA and FTP servers |
+| 20 · IT Admin | 50 · IoT devices |
+| 30 · Finance | 60 · Guest Wi-Fi |
+
+[Original Packet Tracer screenshot](https://raw.githubusercontent.com/Nabeel-N-tech/Enterprise-level-Network/main/assets/topology.webp) · [Troubleshooting guide](https://github.com/Nabeel-N-tech/Enterprise-level-Network#troubleshooting)
+
+</details>
+
+<img width="100%" src="./assets/neon-divider.svg" alt="">
+
+## Web development
 
 <img width="100%" src="./assets/booking.svg" alt="Doctor Appointment System">
 
@@ -50,7 +74,14 @@ I built a filterable gallery with keyboard navigation and pre-rendered pages for
 ## Toolkit
 
 <div align="center">
-  <p>Technologies I use and explore</p>
+  <h3>Networking lab skills</h3>
+  <p>
+    <img alt="Cisco Packet Tracer" src="https://img.shields.io/badge/Cisco-Packet_Tracer-00F5D4?style=for-the-badge&amp;logo=cisco&amp;logoColor=00F5D4">
+    <img alt="Routing and switching" src="https://img.shields.io/badge/Routing_%26_Switching-7000FF?style=for-the-badge">
+    <img alt="VLANs" src="https://img.shields.io/badge/VLANs-FF007F?style=for-the-badge">
+  </p>
+  <p>IPv4 addressing · ARP and ICMP tracing · VLAN troubleshooting · DHCP</p>
+  <h3>Development tools I use and explore</h3>
   <img src="https://skillicons.dev/icons?i=python,django,react,tailwind,ts,nextjs,nodejs,postgres,docker,git&amp;theme=dark&amp;perline=5" alt="Python, Django, React, Tailwind CSS, TypeScript, Next.js, Node.js, PostgreSQL, Docker and Git">
 </div>
 
