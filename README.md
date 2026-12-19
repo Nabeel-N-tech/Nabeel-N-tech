@@ -34,6 +34,14 @@ I worked directly with a New Zealand immigration consultancy to turn its brief i
 
 [Visit Immigration Hub NZ](https://immigrationhub.nz/)
 
+<img src="./assets/bigb.svg" width="100%" alt="BIGB Warehouse Park — responsive React website">
+
+I built a responsive site where visitors can compare warehouse facilities, filter photos by category and browse the gallery with a keyboard. The public demo validates enquiries locally without sending personal details.
+
+`React` `Tailwind CSS` `Vite`
+
+[Explore BIGB Warehouse](https://github.com/Nabeel-N-tech/bigb-warehouse)
+
 <img src="./assets/contact.svg" width="100%" alt="Let’s work together — Kerala, India and remote">
 
 **Open to full-time roles and freelance projects** · [Get in touch](mailto:nabeeln1230@gmail.com)

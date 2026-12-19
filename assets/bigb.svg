@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 184" width="1080" height="184" role="img">
+<title>BIGB Warehouse Park</title>
+<style>
+text{font-family:Arial,"Liberation Sans",sans-serif;fill:white;font-size:48px;font-weight:700;letter-spacing:-1.6px}
+.small{font-family:monospace;font-size:20px;letter-spacing:2px;fill:#65f5cf}
+.move{animation:drive 7s ease-in-out infinite}@keyframes drive{50%{transform:translate(-72px,0)}}
+@media(prefers-reduced-motion:reduce){.move{animation:none}}
+</style>
+<defs>
+<linearGradient id="bg"><stop stop-color="#080e1e"/><stop offset="1" stop-color="#20204a"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#ac89ff"/><stop offset="1" stop-color="#65f5cf"/></linearGradient>
+<clipPath id="crop"><rect width="1080" height="184" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#crop)">
+<rect width="1080" height="184" fill="url(#bg)"/>
+<circle cx="877" cy="84" r="62" fill="#ff9654"/>
+<path d="M685 147V78L790 30L895 78V147Z" fill="#394574" stroke="#acacfa" stroke-width="3"/>
+<path d="M674 80L790 27L906 80" stroke="#cbc7ff" fill="none" stroke-width="6"/>
+<path d="M707 145V90H760V145M772 145V90H825V145M837 145V90H875V145" fill="#121d38" stroke="#899ad4" stroke-width="3"/>
+<path d="M710 100H757M710 109H757M775 100H822M775 109H822" stroke="#677cae" stroke-width="3"/>
+<path d="M606 149H1080" stroke="url(#line)" stroke-width="3"/>
+<g class="move">
+<rect x="878" y="78" width="112" height="58" rx="4" fill="#65f5cf"/>
+<path d="M893 88V126M908 88V126M923 88V126M938 88V126M953 88V126M968 88V126" stroke="#39c7b6" stroke-width="4"/>
+<path d="M994 95H1022L1041 120V136H994Z" fill="#ff9654"/>
+<path d="M1002 102H1019L1031 118H1002Z" fill="#182849"/>
+<path d="M877 136H1042" stroke="#09152a" stroke-width="6"/>
+<g fill="#adc3ff" stroke="#0a142c" stroke-width="7"><circle cx="901" cy="138" r="9"/><circle cx="928" cy="138" r="9"/><circle cx="1018" cy="138" r="9"/></g>
+</g>
+<text x="44" y="71" class="small">04   /   FRONTEND</text>
+<text x="42" y="132">BIGB Warehouse Park</text>
+</g>
+</svg>
