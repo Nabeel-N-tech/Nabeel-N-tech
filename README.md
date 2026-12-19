@@ -92,7 +92,7 @@ I built a filterable gallery with keyboard navigation and pre-rendered pages for
   <table border="0" cellspacing="0" cellpadding="0">
     <tr>
       <td width="50%" align="center"><img width="100%" alt="Nabeel’s GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Nabeel-N-tech&amp;theme=tokyonight&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;title_color=00F5D4&amp;icon_color=FF007F"></td>
-      <td width="50%" align="center"><img width="100%" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=Nabeel-N-tech&amp;theme=tokyonight&amp;hide_border=true&amp;ring=7000FF&amp;fire=FF007F&amp;currStreakLabel=00F5D4"></td>
+      <td width="50%" align="center"><img width="100%" alt="Total Contributions" src="https://streak-stats.demolab.com/?user=Nabeel-N-tech&amp;theme=tokyonight&amp;hide_border=true&amp;hide_current_streak=true&amp;hide_longest_streak=true"></td>
     </tr>
   </table>
   <img width="390" alt="Most used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nabeel-N-tech&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;title_color=00F5D4">
