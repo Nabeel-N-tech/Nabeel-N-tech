@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 184" width="1080" height="184" role="img">
+<title>Doctor Appointment System</title>
+<style>
+text{font-family:Arial,"Liberation Sans",sans-serif;fill:white;font-size:48px;font-weight:700;letter-spacing:-1.6px}
+.small{font-family:monospace;font-size:20px;letter-spacing:2px;fill:#65f5cf}
+.move{animation:beat 4s linear infinite}@keyframes beat{to{stroke-dashoffset:-754}}
+@media(prefers-reduced-motion:reduce){.move{animation:none}}
+</style>
+<defs>
+<linearGradient id="bg"><stop stop-color="#080e1e"/><stop offset="1" stop-color="#20204a"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#ac89ff"/><stop offset="1" stop-color="#65f5cf"/></linearGradient>
+<clipPath id="crop"><rect width="1080" height="184" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#crop)">
+<rect width="1080" height="184" fill="url(#bg)"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path stroke="#9691ff" opacity=".19" d="M738 20v144M770 20v144M802 20v144M834 20v144M866 20v144M898 20v144M930 20v144M962 20v144M994 20v144M1026 20v144M710 33h340M710 65h340M710 97h340M710 129h340M710 161h340"/>
+<path d="M714 97H760L775 80L791 104L810 39L830 150L848 88L859 97H893L906 75L921 103L941 49L958 136L975 97H1045" stroke="url(#line)" stroke-width="4"/>
+<path class="move" d="M714 97H760L775 80L791 104L810 39L830 150L848 88L859 97H893L906 75L921 103L941 49L958 136L975 97H1045" stroke="#fff" stroke-width="5" stroke-dasharray="44 710"/>
+</g>
+<text x="44" y="71" class="small">01   /   FULL STACK</text>
+<text x="42" y="132">Doctor Appointment System</text>
+</g>
+</svg>

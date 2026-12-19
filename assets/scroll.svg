@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="48" viewBox="0 0 224 48">
+<title>View selected work</title>
+<style>.arrow{animation:down 2s ease-in-out infinite}@keyframes down{50%{transform:translateY(5px)}}@media(prefers-reduced-motion:reduce){.arrow{animation:none}}</style>
+<rect width="224" height="48" rx="24" fill="#101a33" stroke="#7896ca" stroke-width="2"/>
+<text x="40" y="30" fill="#fff" font-family="Arial, sans-serif" font-size="17" font-weight="bold">Selected work</text>
+<path class="arrow" d="M177 13v17m-7 -7l7 7 7 -7" stroke="#65f5cf" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

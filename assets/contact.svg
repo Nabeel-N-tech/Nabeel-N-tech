@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 146" width="1080" height="146" role="img">
+<title>Let’s work together</title>
+<style>
+text{font-family:Arial,"Liberation Sans",sans-serif;fill:white;font-size:48px;font-weight:700;letter-spacing:-1.6px}
+.small{font-family:monospace;font-size:20px;letter-spacing:2px;fill:#65f5cf}
+.move{animation:wave 7s ease-in-out infinite}@keyframes wave{50%{transform:translate(-18px,10px)}}
+@media(prefers-reduced-motion:reduce){.move{animation:none}}
+</style>
+<defs>
+<linearGradient id="bg"><stop stop-color="#080e1e"/><stop offset="1" stop-color="#20204a"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#ac89ff"/><stop offset="1" stop-color="#65f5cf"/></linearGradient>
+<clipPath id="crop"><rect width="1080" height="146" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#crop)">
+<rect width="1080" height="146" fill="url(#bg)"/>
+<g fill="none" stroke="url(#line)" stroke-width="2.2" class="move"><path d="M555 108C700 -80 804 265 1110 -10"/>
+<path d="M555 111C700 -75 804 261 1110 -4"/>
+<path d="M555 114C700 -70 804 257 1110 2"/>
+<path d="M555 117C700 -65 804 253 1110 8"/>
+<path d="M555 120C700 -60 804 249 1110 14"/>
+<path d="M555 123C700 -55 804 245 1110 20"/>
+<path d="M555 126C700 -50 804 241 1110 26"/>
+<path d="M555 129C700 -45 804 237 1110 32"/>
+<path d="M555 132C700 -40 804 233 1110 38"/>
+<path d="M555 135C700 -35 804 229 1110 44"/>
+<path d="M555 138C700 -30 804 225 1110 50"/>
+<path d="M555 141C700 -25 804 221 1110 56"/>
+<path d="M555 144C700 -20 804 217 1110 62"/>
+<path d="M555 147C700 -15 804 213 1110 68"/>
+<path d="M555 150C700 -10 804 209 1110 74"/>
+<path d="M555 153C700 -5 804 205 1110 80"/>
+<path d="M555 156C700 0 804 201 1110 86"/>
+<path d="M555 159C700 5 804 197 1110 92"/></g>
+<text x="44" y="52" class="small">KERALA, INDIA   /   REMOTE</text>
+<text x="42" y="113">Let’s work together</text>
+</g>
+</svg>

@@ -6,9 +6,13 @@
 
 I’m **Nabeel**, a developer based in **Kerala, India**. I build Django APIs and React interfaces, from appointment scheduling tools to websites for small businesses.
 
+<p align="center">
+  <a href="#selected-work"><img src="./assets/scroll.svg" width="190" alt="Jump to selected work"></a>
+</p>
+
 ## Selected work
 
-### Doctor Appointment System
+<img src="./assets/booking.svg" width="100%" alt="Doctor Appointment System — full-stack application">
 
 I built both sides of the booking process. Patients can find a doctor and book a visit, while doctors manage availability and upcoming appointments in their own dashboard.
 
@@ -16,7 +20,7 @@ I built both sides of the booking process. Patients can find a doctor and book a
 
 [Explore the code](https://github.com/Nabeel-N-tech/Doctor-appointment-system) · [Try the demo](https://doctor-appointment-system-pi-azure.vercel.app/)
 
-### Immigration Hub NZ
+<img src="./assets/immigration.svg" width="100%" alt="Immigration Hub NZ — client website">
 
 I worked directly with a New Zealand immigration consultancy to turn its brief into a responsive website. I built the page layouts, configured search metadata and deployed the site on Vercel.
 
@@ -24,6 +28,6 @@ I worked directly with a New Zealand immigration consultancy to turn its brief i
 
 [Visit Immigration Hub NZ](https://immigrationhub.nz/)
 
----
+<img src="./assets/contact.svg" width="100%" alt="Let’s work together — Kerala, India and remote">
 
 **Open to full-time roles and freelance projects** · [Get in touch](mailto:nabeeln1230@gmail.com)
