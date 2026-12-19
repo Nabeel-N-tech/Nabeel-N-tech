@@ -6,19 +6,19 @@ text{font-family:Arial,"Liberation Sans",sans-serif;fill:#f7f8ff}
 .role{font-size:31px;font-weight:700;letter-spacing:-.7px}
 .info{font-size:21px;fill:#d0d7ef}
 .name{fill:#f7f8ff;opacity:0}
-.n0{opacity:1;animation:english 10s ease-in-out infinite}
-.n1{animation:malayalam 10s ease-in-out infinite}
-.n2{animation:hindi 10s ease-in-out infinite}
-.n3{animation:arabic 10s ease-in-out infinite}
-@keyframes english{0%,20%,100%{opacity:1}25%,95%{opacity:0}}
-@keyframes malayalam{0%,20%,50%,100%{opacity:0}25%,45%{opacity:1}}
-@keyframes hindi{0%,45%,75%,100%{opacity:0}50%,70%{opacity:1}}
-@keyframes arabic{0%,70%,100%{opacity:0}75%,95%{opacity:1}}
+.n0{opacity:1;animation:english 12s cubic-bezier(.37,0,.63,1) infinite}
+.n1{animation:malayalam 12s cubic-bezier(.37,0,.63,1) infinite}
+.n2{animation:hindi 12s cubic-bezier(.37,0,.63,1) infinite}
+.n3{animation:arabic 12s cubic-bezier(.37,0,.63,1) infinite}
+@keyframes english{0%,19%,100%{opacity:1}22%,97%{opacity:0}}
+@keyframes malayalam{0%,22%,47%,100%{opacity:0}25%,44%{opacity:1}}
+@keyframes hindi{0%,47%,72%,100%{opacity:0}50%,69%{opacity:1}}
+@keyframes arabic{0%,72%,97%,100%{opacity:0}75%,94%{opacity:1}}
 .tag{font:bold 21px monospace;letter-spacing:1.5px;fill:#8cfce9}
 .still{display:none}
 .float{animation:drift 5s ease-in-out infinite}
 @keyframes drift{50%{transform:translateY(-9px)}}
-@media(prefers-reduced-motion:reduce){.name,.float{animation:none}.name{opacity:1}.tag{display:none}.still{display:inline}.n0{transform:translate(27px,42px) scale(.49)}.n1{transform:translate(345px,42px) scale(.49)}.n2{transform:translate(27px,111px) scale(.49)}.n3{transform:translate(345px,111px) scale(.49)}}
+@media(prefers-reduced-motion:reduce){.name,.float{animation:none}.tag{display:none}.still{display:inline}}
 .dev{fill:#f7f8ff}.net{fill:#57f6da}
 .role tspan{animation:glint 8s ease-in-out infinite}
 .net tspan{animation-name:packet}
