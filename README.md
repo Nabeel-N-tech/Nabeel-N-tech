@@ -1,9 +1,10 @@
 <div align="center">
   <img width="100%" alt="Welcome to my Digital Workspace" src="https://capsule-render.vercel.app/api?type=waving&amp;height=220&amp;color=0:7000FF,55:FF007F,100:00F5D4&amp;animation=twinkling&amp;text=Welcome%20to%20my%20Digital%20Workspace&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=38" />
-  <h1>Nabeel N</h1>
-  <strong>Python Full-Stack Developer · Junior Network Engineer</strong><br>
-  Kerala, India · Open to full-time and freelance work
-  <br><br>
+  <picture>
+    <source media="(max-width: 640px)" srcset="./assets/identity-mobile.svg">
+    <img width="100%" src="./assets/identity.svg" alt="Nabeel N · Python Full-Stack Developer · Junior Network Engineer · Kerala, India · Open to full-time and freelance work">
+  </picture>
+  <br>
   <img width="680" alt="Junior Network Engineer and Python Full-Stack Developer" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=23&amp;duration=3200&amp;pause=1400&amp;color=00F5D4&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=52&amp;lines=Junior+Network+Engineer;Cisco+Packet+Tracer+%E2%80%A2+Routing+%26+Switching;Python+Full-Stack+Developer;Django+REST+Framework+%E2%80%A2+React" />
   <p>
     <a href="https://nabeeln-dev.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-00F5D4?style=for-the-badge&amp;logo=vercel&amp;logoColor=111827"></a>
