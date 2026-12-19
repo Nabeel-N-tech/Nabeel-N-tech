@@ -21,7 +21,7 @@ text{font-family:Arial,"Liberation Sans",sans-serif;fill:white;font-size:48px;fo
 <path d="M637 124Q766 4 975 36" fill="none" stroke="#79efd9" stroke-width="2.5" stroke-dasharray="6 8"/>
 <circle cx="637" cy="124" r="6" fill="#65f5cf"/>
 <g class="move"><path transform="translate(982 37) rotate(9)" d="M29 0Q26 -4 19 -4L6 -4L-9 -23H-15L-8 -4L-21 -3L-27 -10H-31L-28 0L-31 10H-27L-21 3L-8 4L-15 23H-9L6 4L19 4Q26 4 29 0" fill="#74ffe2"/></g>
-<text x="44" y="71" class="small">02   /   CLIENT WEBSITE</text>
+<text x="44" y="71" class="small">03   /   CLIENT WEBSITE</text>
 <text x="42" y="132">Immigration Hub NZ</text>
 </g>
 </svg>

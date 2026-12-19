@@ -18,7 +18,7 @@ text{font-family:Arial,"Liberation Sans",sans-serif;fill:white;font-size:48px;fo
 <path d="M714 97H760L775 80L791 104L810 39L830 150L848 88L859 97H893L906 75L921 103L941 49L958 136L975 97H1045" stroke="url(#line)" stroke-width="4"/>
 <path class="move" d="M714 97H760L775 80L791 104L810 39L830 150L848 88L859 97H893L906 75L921 103L941 49L958 136L975 97H1045" stroke="#fff" stroke-width="5" stroke-dasharray="44 710"/>
 </g>
-<text x="44" y="71" class="small">01   /   FULL STACK</text>
+<text x="44" y="71" class="small">02   /   FULL STACK</text>
 <text x="42" y="132">Doctor Appointment System</text>
 </g>
 </svg>

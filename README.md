@@ -1,16 +1,22 @@
-<img src="./assets/orbit.svg" width="100%" alt="Nabeel N — Python Full-Stack Developer · Django REST Framework and React · Available for work">
+<img src="./assets/orbit.svg" width="100%" alt="Nabeel N — Python Full-Stack Developer · Junior Network Engineer · Kerala, India">
 
 <p align="center">
   <a href="https://nabeeln-dev.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp; <a href="https://linkedin.com/in/nabeel-n-dev"><strong>LinkedIn</strong></a> &nbsp; · &nbsp; <a href="https://docs.google.com/document/d/1csLY3mK6CC9H_Rbbi9rpna2t7UYLI1h_/export?format=pdf"><strong>Résumé (PDF)</strong></a> &nbsp; · &nbsp; <a href="mailto:nabeeln1230@gmail.com"><strong>Email</strong></a>
 </p>
 
-I’m **Nabeel**, a developer based in **Kerala, India**. I build Django APIs and React interfaces, from appointment scheduling tools to websites for small businesses.
+I’m **Nabeel**, a **Junior Network Engineer** and **Python Full-Stack Developer** based in Kerala, India. I build Django APIs and React interfaces, from appointment scheduling tools to websites for small businesses.
 
 <p align="center">
   <a href="#selected-work"><img src="./assets/scroll.svg" width="190" alt="Jump to selected work"></a>
 </p>
 
 ## Selected work
+
+<img src="./assets/network.svg" width="100%" alt="Cisco Packet Tracer — Network Project 2">
+
+Explore my Packet Tracer lab with a walkthrough for tracing traffic between endpoints and checking how devices forward packets.
+
+[Read the lab guide](./labs/network-project-2/) · [Download the Packet Tracer file](https://raw.githubusercontent.com/Nabeel-N-tech/Nabeel-N-tech/main/labs/network-project-2/network_project2.pkt)
 
 <img src="./assets/booking.svg" width="100%" alt="Doctor Appointment System — full-stack application">
 

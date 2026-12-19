@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 320" width="1080" height="320" role="img" aria-labelledby="title desc">
-<title id="title">Nabeel N — Python Full-Stack Developer</title>
+<title id="title">Nabeel N — Junior Network Engineer and Python Full-Stack Developer</title>
 <desc id="desc">A rotating orbit of mint and violet lines next to Nabeel’s name.</desc>
 <style>
   text { font-family: Arial, "Liberation Sans", sans-serif; fill:#f7f9ff }
@@ -95,7 +95,7 @@
   <circle cx="65" cy="68" r="5" fill="#65f5cf"/>
   <text x="90" y="74" class="label">AVAILABLE FOR WORK</text>
   <text x="49" y="174" font-size="94" font-weight="700" letter-spacing="-5">Nabeel N<tspan fill="#65f5cf">.</tspan></text>
-  <text x="55" y="226" font-size="34" fill="#d8e4ff">Python Full-Stack Developer</text>
-  <text x="56" y="272" class="label">DJANGO REST FRAMEWORK  /  REACT</text>
+  <text x="55" y="224" font-size="33" fill="#d8e4ff">Python Full-Stack Developer</text>
+  <text x="55" y="268" font-size="33" style="fill:#65f5cf">Junior Network Engineer</text>
 </g>
 </svg>
