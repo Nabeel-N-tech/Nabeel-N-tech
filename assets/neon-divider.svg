@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="30" viewBox="0 0 1000 30">
+<defs>
+<linearGradient id="neon">
+<stop stop-color="#00F5D4" stop-opacity="0"/><stop offset=".24" stop-color="#00F5D4"/><stop offset=".5" stop-color="#7000FF"/><stop offset=".76" stop-color="#FF007F"/><stop offset="1" stop-color="#FF007F" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<path d="M0 15H422L432 5H465L475 15H525L535 25H568L578 15H1000" fill="none" stroke="url(#neon)" stroke-width="2"/>
+<path d="M482 15l8-8h20l8 8-8 8h-20z" fill="#1a1b38" stroke="#9366ff"/>
+<circle cx="494" cy="15" r="3" fill="#00F5D4"/><circle cx="506" cy="15" r="3" fill="#FF007F"/>
+</svg>
