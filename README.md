@@ -16,7 +16,7 @@ I’m **Nabeel**, a **Junior Network Engineer** and **Python Full-Stack Develope
 
 Explore my Packet Tracer lab with a walkthrough for tracing traffic between endpoints and checking how devices forward packets.
 
-[Read the lab guide](./labs/network-project-2/) · [Download the Packet Tracer file](https://raw.githubusercontent.com/Nabeel-N-tech/Nabeel-N-tech/main/labs/network-project-2/network_project2.pkt)
+[Read the lab guide](https://github.com/Nabeel-N-tech/Enterprise-level-Network) · [Download the Packet Tracer file](https://raw.githubusercontent.com/Nabeel-N-tech/Enterprise-level-Network/main/network_project2.pkt)
 
 <img src="./assets/booking.svg" width="100%" alt="Doctor Appointment System — full-stack application">
 
