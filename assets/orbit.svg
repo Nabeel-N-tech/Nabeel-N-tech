@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 320" width="1080" height="320" role="img" aria-labelledby="title desc">
+<title id="title">Nabeel N — Python Full-Stack Developer</title>
+<desc id="desc">A rotating orbit of mint and violet lines next to Nabeel’s name.</desc>
+<style>
+  text { font-family: Arial, "Liberation Sans", sans-serif; fill:#f7f9ff }
+  .label { font: bold 19px "Courier New", monospace; letter-spacing:2px; fill:#65f5cf }
+  .orbit { transform-origin: 856px 160px; animation: spin 46s linear infinite }
+  .signal { animation: pulse 3s ease-in-out infinite }
+  @keyframes spin { to { transform:rotate(360deg) } }
+  @keyframes pulse { 50% { opacity:.42 } }
+  @media (prefers-reduced-motion: reduce) { .orbit,.signal { animation:none } }
+</style>
+<defs>
+  <radialGradient id="sky" cx="80%" cy="52%" r="62%">
+    <stop stop-color="#242454"/><stop offset="1" stop-color="#080e1e"/>
+  </radialGradient>
+  <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0.75">
+    <stop stop-color="#ad80ff"/><stop offset=".5" stop-color="#7e9dff"/><stop offset="1" stop-color="#4fffd0"/>
+  </linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="4" cy="4" r="1" fill="#b3d7ff" opacity=".17"/>
+  </pattern>
+  <clipPath id="frame"><rect width="1080" height="320" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1080" height="320" fill="url(#sky)"/>
+  <rect x="580" width="500" height="320" fill="url(#dots)"/>
+  <g class="orbit">
+    <g transform="translate(856 160)" fill="none" stroke="url(#ink)" stroke-width="1.6">
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(0) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(6) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(12) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(18) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(24) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(30) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(36) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(42) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(48) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(54) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(60) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(66) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(72) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(78) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(84) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(90) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(96) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(102) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(108) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(114) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(120) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(126) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(132) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(138) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(144) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(150) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(156) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(162) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(168) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(174) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(180) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(186) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(192) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(198) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(204) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(210) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(216) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(222) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(228) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(234) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(240) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(246) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(252) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(258) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(264) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(270) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(276) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(282) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(288) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(294) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(300) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(306) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(312) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(318) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(324) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(330) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(336) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(342) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(348) rotate(28 32 0)"/>
+      <ellipse rx="118" ry="49" cx="32" transform="rotate(354) rotate(28 32 0)"/>
+      <circle cx="0" cy="-147" r="6" fill="#edffff" stroke="#62ffda" stroke-width="3"/>
+      <circle cx="0" cy="147" r="4" fill="#fff" stroke="#ae95ff" stroke-width="3"/>
+    </g>
+  </g>
+  <circle cx="65" cy="68" r="12" class="signal" fill="#60ffca" opacity=".14"/>
+  <circle cx="65" cy="68" r="5" fill="#65f5cf"/>
+  <text x="90" y="74" class="label">AVAILABLE FOR WORK</text>
+  <text x="49" y="174" font-size="94" font-weight="700" letter-spacing="-5">Nabeel N<tspan fill="#65f5cf">.</tspan></text>
+  <text x="55" y="226" font-size="34" fill="#d8e4ff">Python Full-Stack Developer</text>
+  <text x="56" y="272" class="label">DJANGO REST FRAMEWORK  /  REACT</text>
+</g>
+</svg>
