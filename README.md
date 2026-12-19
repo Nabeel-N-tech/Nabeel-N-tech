@@ -1,47 +1,79 @@
-<img src="./assets/orbit.svg" width="100%" alt="Nabeel N — Python Full-Stack Developer · Junior Network Engineer · Kerala, India">
+<div align="center">
+  <img width="100%" alt="Welcome to my Digital Workspace" src="https://capsule-render.vercel.app/api?type=waving&amp;height=220&amp;color=0:7000FF,55:FF007F,100:00F5D4&amp;animation=twinkling&amp;text=Welcome%20to%20my%20Digital%20Workspace&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=38" />
+  <h1>Nabeel N</h1>
+  <strong>Python Full-Stack Developer · Junior Network Engineer</strong><br>
+  Kerala, India · Open to full-time and freelance work
+  <br><br>
+  <img width="680" alt="Full-Stack Engineer &amp; UI Architect" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=23&amp;duration=3200&amp;pause=1400&amp;color=00F5D4&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=52&amp;lines=Full-Stack+Engineer+%26+UI+Architect;Building+Scalable+Systems+%26+Open-Source+Tools;Always+Learning+%E2%80%A2+Always+Shipping" />
+  <p>
+    <a href="https://nabeeln-dev.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-00F5D4?style=for-the-badge&amp;logo=vercel&amp;logoColor=111827"></a>
+    <a href="https://linkedin.com/in/nabeel-n-dev"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-7000FF?style=for-the-badge"></a>
+    <a href="mailto:nabeeln1230@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-FF007F?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+  </p>
+  <a href="#selected-work">Projects</a> · <a href="#toolkit">Toolkit</a> · <a href="#github-activity">Activity</a> · <a href="https://docs.google.com/document/d/1csLY3mK6CC9H_Rbbi9rpna2t7UYLI1h_/export?format=pdf">Résumé ↓</a>
+</div>
 
-<p align="center">
-  <a href="https://nabeeln-dev.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp; <a href="https://linkedin.com/in/nabeel-n-dev"><strong>LinkedIn</strong></a> &nbsp; · &nbsp; <a href="https://docs.google.com/document/d/1csLY3mK6CC9H_Rbbi9rpna2t7UYLI1h_/export?format=pdf"><strong>Résumé (PDF)</strong></a> &nbsp; · &nbsp; <a href="mailto:nabeeln1230@gmail.com"><strong>Email</strong></a>
-</p>
+<img width="100%" src="./assets/neon-divider.svg" alt="">
 
-I’m **Nabeel**, a **Junior Network Engineer** and **Python Full-Stack Developer** based in Kerala, India. I build Django APIs and React interfaces, from appointment scheduling tools to websites for small businesses.
-
-<p align="center">
-  <a href="#selected-work"><img src="./assets/scroll.svg" width="190" alt="Jump to selected work"></a>
-</p>
+- 🔭 **Current focus** · Building React interfaces and Django APIs for booking and business websites.
+- 🌱 **Learning** · PostgreSQL, Docker and network troubleshooting.
+- ⚡ **Fun fact** · My projects let you follow a packet from TVM to Kochi or a booking from patient to doctor.
 
 ## Selected work
 
-<img src="./assets/network.svg" width="100%" alt="Cisco Packet Tracer — Network Project 2">
+<img width="100%" src="./assets/network.svg" alt="Enterprise Network Lab">
 
-Explore my Packet Tracer lab with a walkthrough for tracing traffic between endpoints and checking how devices forward packets.
+**Kochi HQ ↔ TVM branch** · Follow a packet through a two-site Cisco Packet Tracer lab with six HQ VLANs.
 
-[Read the lab guide](https://github.com/Nabeel-N-tech/Enterprise-level-Network) · [Download the Packet Tracer file](https://raw.githubusercontent.com/Nabeel-N-tech/Enterprise-level-Network/main/network_project2.pkt)
+[Explore the topology](https://github.com/Nabeel-N-tech/Enterprise-level-Network) · [Download the lab](https://raw.githubusercontent.com/Nabeel-N-tech/Enterprise-level-Network/main/network_project2.pkt)
 
-<img src="./assets/booking.svg" width="100%" alt="Doctor Appointment System — full-stack application">
+<img width="100%" src="./assets/booking.svg" alt="Doctor Appointment System">
 
-I built both sides of the booking process. Patients can find a doctor and book a visit, while doctors manage availability and upcoming appointments in their own dashboard.
+I built a React booking flow for patients and a dashboard for doctors to manage availability and appointments through a Django REST API.
 
-`Python` `Django REST Framework` `React` `JWT`
+[Source code](https://github.com/Nabeel-N-tech/Doctor-appointment-system) · [Live demo](https://doctor-appointment-system-pi-azure.vercel.app/)
 
-[Explore the code](https://github.com/Nabeel-N-tech/Doctor-appointment-system) · [Try the demo](https://doctor-appointment-system-pi-azure.vercel.app/)
+<img width="100%" src="./assets/immigration.svg" alt="Immigration Hub NZ">
 
-<img src="./assets/immigration.svg" width="100%" alt="Immigration Hub NZ — client website">
-
-I worked directly with a New Zealand immigration consultancy to turn its brief into a responsive website. I built the page layouts, configured search metadata and deployed the site on Vercel.
-
-`React` `Tailwind CSS` `Vercel`
+I worked with a New Zealand consultancy on responsive layouts, search metadata and deployment with React, Tailwind CSS and Vercel.
 
 [Visit Immigration Hub NZ](https://immigrationhub.nz/)
 
-<img src="./assets/bigb.svg" width="100%" alt="BIGB Warehouse Park — responsive React website">
+<img width="100%" src="./assets/bigb.svg" alt="BIGB Warehouse Park">
 
-I built a responsive site where visitors can compare warehouse facilities, filter photos by category and browse the gallery with a keyboard. The public demo validates enquiries locally without sending personal details.
-
-`React` `Tailwind CSS` `Vite`
+I built a filterable gallery with keyboard navigation and pre-rendered pages for comparing warehouse facilities. The public demo validates enquiries locally.
 
 [Explore BIGB Warehouse](https://github.com/Nabeel-N-tech/bigb-warehouse)
 
-<img src="./assets/contact.svg" width="100%" alt="Let’s work together — Kerala, India and remote">
+<img width="100%" src="./assets/neon-divider.svg" alt="">
 
-**Open to full-time roles and freelance projects** · [Get in touch](mailto:nabeeln1230@gmail.com)
+## Toolkit
+
+<div align="center">
+  <p>Technologies I use and explore</p>
+  <img src="https://skillicons.dev/icons?i=python,django,react,tailwind,ts,nextjs,nodejs,postgres,docker,git&amp;theme=dark&amp;perline=5" alt="Python, Django, React, Tailwind CSS, TypeScript, Next.js, Node.js, PostgreSQL, Docker and Git">
+</div>
+
+## GitHub activity
+
+<div align="center">
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="50%" align="center"><img width="100%" alt="Nabeel’s GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Nabeel-N-tech&amp;theme=tokyonight&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;title_color=00F5D4&amp;icon_color=FF007F"></td>
+      <td width="50%" align="center"><img width="100%" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=Nabeel-N-tech&amp;theme=tokyonight&amp;hide_border=true&amp;ring=7000FF&amp;fire=FF007F&amp;currStreakLabel=00F5D4"></td>
+    </tr>
+  </table>
+  <img width="390" alt="Most used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nabeel-N-tech&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;title_color=00F5D4">
+  <img width="100%" alt="Recent GitHub activity" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Nabeel-N-tech&amp;theme=tokyo-night&amp;area=true&amp;hide_border=true&amp;line=00F5D4&amp;point=FF007F&amp;area_color=7000FF">
+</div>
+
+<!-- Generated daily by .github/workflows/snake.yml on the output branch. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nabeel-N-tech/Nabeel-N-tech/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" alt="Snake moving across my contribution grid" src="https://raw.githubusercontent.com/Nabeel-N-tech/Nabeel-N-tech/output/github-contribution-grid-snake.svg">
+</picture>
+
+<div align="center">
+  <strong>Have a project in mind?</strong> <a href="mailto:nabeeln1230@gmail.com">Email me</a>
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;section=footer&amp;height=90&amp;color=0:00F5D4,55:7000FF,100:FF007F">
+</div>
