@@ -1,8 +1,10 @@
 <div align="center">
   <img width="100%" alt="Welcome to my Digital Workspace" src="https://capsule-render.vercel.app/api?type=waving&amp;height=220&amp;color=0:7000FF,55:FF007F,100:00F5D4&amp;animation=twinkling&amp;text=Welcome%20to%20my%20Digital%20Workspace&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=38" />
   <picture>
-    <source media="(max-width: 640px)" srcset="./assets/identity-mobile.svg">
-    <img width="100%" src="./assets/identity.svg" alt="Nabeel N · Python Full-Stack Developer · Junior Network Engineer · Kerala, India · Open to full-time and freelance work">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/static-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/static.svg">
+    <source media="(max-width: 640px)" srcset="./assets/multilingual-mobile.svg">
+    <img width="100%" src="./assets/multilingual.svg" alt="Nabeel N · Python Full-Stack Developer · Junior Network Engineer · Kerala, India · Open to full-time and freelance work">
   </picture>
   <p>
     <a href="https://nabeeln-dev.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-00F5D4?style=for-the-badge&amp;logo=vercel&amp;logoColor=111827"></a>
